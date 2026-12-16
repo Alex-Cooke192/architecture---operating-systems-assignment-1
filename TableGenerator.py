@@ -5,12 +5,6 @@ class TableGenerator():
     def __init__(self):
         pass
 
-    def create_matlab_tables(self):
-        self.create_table() # CPU Usage
-        self.create_table() # Memory Usage
-        self.create_table() # Virtual Memory Usage
-        self.create_table() # Thread Count
-
     def create_table(self, data, metric):
         console = Console()
 
@@ -35,3 +29,5 @@ class TableGenerator():
 
         console.print(table)
         return
+
+    

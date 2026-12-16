@@ -3,6 +3,7 @@ import psutil
 class DataCollector:
     def __init__(self, pid):
         self.process = psutil.Process(pid)
+        self.pid = pid
 
     def collect_memory(self):
         return self.process.memory_info().rss
@@ -18,5 +19,7 @@ class DataCollector:
 
     def check_running(self):
         return self.process.is_running()
+
+
 
 
