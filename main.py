@@ -76,10 +76,10 @@ def main():
         thread_count.append(thread_count_sim_values)
 
     # Display unaveraged results in tables
-    tableGenerator.produce_table(cpu_usage, "CPU Usage")
-    tableGenerator.produce_table(memory_usage, "Memory Usage")
-    tableGenerator.produce_table(virtual_memory_usage, "Virtual Memory Usage")
-    tableGenerator.produce_table(thread_count, "Thread Count")
+    tableGenerator.create_table(cpu_usage, "CPU Usage")
+    tableGenerator.create_table(memory_usage, "Memory Usage")
+    tableGenerator.create_table(virtual_memory_usage, "Virtual Memory Usage")
+    tableGenerator.create_table(thread_count, "Thread Count")
 
     cpu_usage_avg = calculate_averages(cpu_usage)
     memory_usage_avg = calculate_averages(memory_usage)
