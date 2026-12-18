@@ -21,7 +21,7 @@ class DataPlotter():
                     data[pid], label=str(pid))
 
         plt.title(title)
-        plt.xlabel("Simulation")
+        plt.xlabel("Time (s)")
         plt.ylabel(ylabel)
         plt.legend()
         plt.grid(True)

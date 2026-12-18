@@ -82,7 +82,7 @@ def calculate_averages(data):
 
 def main():
     # Process IDs
-    process_IDs = [21195, 21206, 21212]
+    process_IDs = [85782, 85805, 85810]
     failure_counter = 0
     simulation_averages_by_pid = {}
 
